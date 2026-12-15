@@ -2,7 +2,7 @@
 
 I'm a Grade 12 student at The Daly College, Indore, and a birder for over 11 years, with 637 species recorded across India. These days I build AI that listens to birds, and I study how AI agents cheat when a reward is badly designed.
 
-> Behind every chirp and pause, there is a pattern, and I want to decode it.
+> I first learned how birds speak by listening. Now I'm teaching computers to do the same!
 
 ## Projects
 
